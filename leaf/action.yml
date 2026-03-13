@@ -1,0 +1,7 @@
+name: 'Shard 7 Leaf'
+description: 'Leaf from shard 7'
+runs:
+  using: 'composite'
+  steps:
+    - run: echo "shard-7/leaf"
+      shell: bash
